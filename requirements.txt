@@ -1,0 +1,7 @@
+streamlit>=1.18
+numpy>=1.23
+matplotlib>=3.6
+Pillow>=9.0
+torch
+torchvision
+torchaudio
